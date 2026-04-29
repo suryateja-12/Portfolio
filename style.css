@@ -1,0 +1,188 @@
+/* RESET */
+html{
+	scroll-behavior: smooth;
+	}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 25px;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+header h1 {
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+/* NAV BUTTONS */
+header nav a {
+    text-decoration: none;
+}
+
+header button {
+    margin: 6px;
+    padding: 10px 18px;
+    border: none;
+    background: #00f5d4;
+    color: #000;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+header button:hover {
+    background: #00c9a7;
+    transform: scale(1.1);
+}
+
+/* SECTIONS */
+section {
+    padding: 40px 20px;
+    text-align: center;
+	transition:0.3s;
+}
+section:target {
+    background: rgba(0, 245, 212, 0.08);
+    box-shadow: 0 0 12px rgba(0, 245, 212, 0.3);
+    border-radius: 10px;
+}
+
+section h1 {
+    color: #00f5d4;
+    margin-bottom: 15px;
+}
+
+/* PARAGRAPHS */
+section p {
+    margin: 10px 0;
+}
+
+/* LINKS */
+section a {
+    color: #00f5d4;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section a:hover {
+    text-decoration: underline;
+}
+
+/* SKILLS LIST */
+ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+ul li {
+    background: #00f5d4;
+    color: #000;
+    margin: 8px auto;
+    padding: 10px;
+    width: 220px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* TABLE */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: #ffffff;
+    color: #000;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th {
+    background: #00f5d4;
+    padding: 12px;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* FORM */
+form {
+    margin-top: 20px;
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+    border-radius: 6px;
+    border: none;
+    width: 200px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+button[type="submit"] {
+    background: #00f5d4;
+    color: #000;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button[type="submit"]:hover {
+    background: #00c9a7;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0,0,0,0.7);
+    margin-top: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    header button {
+        display: block;
+        margin: 10px auto;
+        width: 80%;
+    }
+
+    ul li {
+        width: 80%;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    input {
+        width: 80%;
+    }
+}
